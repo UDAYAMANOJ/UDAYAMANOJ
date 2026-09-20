@@ -17,7 +17,7 @@ Based in Chennai, India. My international experience includes periodic customer 
 ## Selected evidence
 
 - Lead **three automotive programs: one production and two pre-production**.
-- Led algorithm, data-capture and annotation teams through SIL, PIL, HIL and VIL validation, improving combined object-classification and direction accuracy from **approximately 63% to more than 95% at final vehicle-in-the-loop validation**.
+- Led algorithm, data-capture and annotation teams through SIL, PIL, HIL and VIL validation, improving a combined object-classification and direction measure from **approximately 63% to more than 95% at final vehicle-in-the-loop validation** in a specific program context.
 - At Valeo, manage **5 direct reports** and coordinate **approximately 20–25 cross-functional teams**.
 - At Aptiv, managed **3 direct reports** and coordinated **approximately 20 cross-functional teams**, driving integration, latency resolution and customer acceptance toward production launch.
 
@@ -37,19 +37,22 @@ I led algorithm, data-capture and annotation teams across the full SIL, PIL, HIL
 - Systems architecture, interface definition, requirements translation and integration
 - AUTOSAR, CAN, diagnostics, SIL/PIL/HIL/VIL, ASPICE and traceability
 - Active learning: ROS 2
-- Clean-room portfolio projects using synthetic data and reproducible simulations
 
-## Portfolio roadmap
+## Portfolio projects
 
-Planned repositories will be independent demonstrations; they will not contain employer code, datasets, vehicle configurations or confidential information.
+All projects below are clean-room demonstrations that use synthetic data, simulations or public research content. They contain no employer code, customer data, vehicle configurations or confidential artifacts.
 
-1. `autonomy-interface-lab` — simulated autonomy interfaces, ownership boundaries and acceptance tests  
-2. `perception-validation-notebook` — synthetic classification and direction evaluation  
-3. `technical-product-casebook` — sanitized systems and leadership case studies  
+| Project | Evidence of capability |
+| --- | --- |
+| [ADAS Program Control Tower](https://github.com/UDAYAMANOJ/Adas-program-control-tower) | Interactive synthetic dashboard for ADAS computer-vision milestones, validation readiness, resources, risks and recovery scenarios. |
+| [Autonomy Interface Lab](https://github.com/UDAYAMANOJ/autonomy-interface-lab) | Simulated autonomy interfaces, ownership boundaries and acceptance tests. |
+| [Perception Validation Notebook](https://github.com/UDAYAMANOJ/perception-validation-notebook) | Reproducible synthetic classification and direction-estimation evaluation with error analysis. |
+| [Technical Product Casebook](https://github.com/UDAYAMANOJ/technical-product-casebook) | Sanitized ADAS integration, perception validation and multi-program leadership cases. |
+| [SIGGRAPH RAG](https://github.com/UDAYAMANOJ/siggraph-rag) | Full-stack retrieval-augmented generation application for exploring SIGGRAPH research-paper content. |
 
 ## Contact
 
-- LinkedIn: *https://www.linkedin.com/in/connectwithmanoju/*
-- Email: *udayamanoj1@gmail.com*
+- LinkedIn: [linkedin.com/in/connectwithmanoju](https://www.linkedin.com/in/connectwithmanoju/)
+- Email: udayamanoj1@gmail.com
 
 I am interested in technical product and systems leadership opportunities across autonomous systems, embedded platforms and Physical AI.
