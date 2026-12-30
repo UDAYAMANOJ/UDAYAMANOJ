@@ -1,58 +1,45 @@
-# Manoj Kumar Udaya Kumar
+# Hello, I'm Manoj 👋
 
-**Technical Product & Systems Leader — Autonomous Systems, Embedded Platforms and Physical AI**
+**Autonomy Beyond the Lab**  
+Computer Vision Function Owner @ Valeo · ADAS · AI Orchestration
 
-I work where customer needs, software, sensing and vehicle behavior meet. Across 8+ years at General Motors, Aptiv and Valeo, I have progressed from embedded development and validation to ADAS product ownership and computer-vision leadership.
+What happens between an algorithm running and a vehicle behaving as intended? That's where my work begins.
 
-My supporting focus is autonomy systems, computer vision and systems integration: making independently developed components work together, aligning teams around delivery priorities, and validating performance in the vehicle.
+I bring 8+ years of automotive software and ADAS experience across Valeo, Aptiv and GM-related programmes. I work at the intersection of perception, embedded integration, vehicle-level validation and customer delivery, and champion AI adoption in engineering workflows.
 
-Based in Chennai, India. My international experience includes periodic customer and vehicle-testing travel to South Korea and remote collaboration with Germany, China, Japan and North America.
+[**Explore my portfolio**](https://udayamanoj.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/connectwithmanoju/)
 
-## Career progression
+## Selected projects
 
-- **Valeo — Function Owner, Computer Vision:** 23 March 2025–present. Previously Senior Engineer, Technology Management.
-- **Aptiv — ADAS Product Owner:** 24 August 2021–3 November 2022. Previously Embedded Software Developer.
-- **General Motors — Embedded Software Developer:** 1 October 2019–19 May 2021. Previously Embedded Software Validation Engineer and Graduate Engineer Trainee.
-
-## Selected evidence
-
-- Lead **three automotive programs: one production and two pre-production**.
-- Led algorithm, data-capture and annotation teams through SIL, PIL, HIL and VIL validation, improving a combined object-classification and direction measure from **approximately 63% to more than 95% at final vehicle-in-the-loop validation** in a specific program context.
-- At Valeo, manage **5 direct reports** and coordinate **approximately 20–25 cross-functional teams**.
-- At Aptiv, managed **3 direct reports** and coordinated **approximately 20 cross-functional teams**, driving integration, latency resolution and customer acceptance toward production launch.
-
-## Leadership and systems case studies
-
-### Bringing a fragmented ADAS program to launch
-
-A sanitized professional summary: I defined system and software architecture plus interfaces across supplier and internal components, aligned cross-functional teams, and drove integration, latency resolution and customer acceptance through production launch.
-
-### Improving perception through the validation chain
-
-I led algorithm, data-capture and annotation teams across the full SIL, PIL, HIL and VIL validation chain. The work connected requirements, data quality, implementation and vehicle evidence through a shared feedback loop.
-
-## Technical focus
-
-- C++, Python, computer vision, VSLAM and sensor fusion
-- Systems architecture, interface definition, requirements translation and integration
-- AUTOSAR, CAN, diagnostics, SIL/PIL/HIL/VIL, ASPICE and traceability
-- Active learning: ROS 2
-
-## Portfolio projects
-
-All projects below are clean-room demonstrations that use synthetic data, simulations or public research content. They contain no employer code, customer data, vehicle configurations or confidential artifacts.
-
-| Project | Evidence of capability |
+| Project | What it demonstrates |
 | --- | --- |
-| [ADAS Program Control Tower](https://github.com/UDAYAMANOJ/Adas-program-control-tower) | Interactive synthetic dashboard for ADAS computer-vision milestones, validation readiness, resources, risks and recovery scenarios. |
-| [Autonomy Interface Lab](https://github.com/UDAYAMANOJ/autonomy-interface-lab) | Simulated autonomy interfaces, ownership boundaries and acceptance tests. |
-| [Perception Validation Notebook](https://github.com/UDAYAMANOJ/perception-validation-notebook) | Reproducible synthetic classification and direction-estimation evaluation with error analysis. |
-| [Technical Product Casebook](https://github.com/UDAYAMANOJ/technical-product-casebook) | Sanitized ADAS integration, perception validation and multi-program leadership cases. |
-| [SIGGRAPH RAG](https://github.com/UDAYAMANOJ/siggraph-rag) | Full-stack retrieval-augmented generation application for exploring SIGGRAPH research-paper content. |
+| [**Perception Validation Notebook**](https://github.com/UDAYAMANOJ/perception-validation-notebook) | Reproducible synthetic object-classification and direction-estimation evaluation, with error analysis. |
+| [**Autonomy Interface Lab**](https://github.com/UDAYAMANOJ/autonomy-interface-lab) | Simulated message contracts, component boundaries and acceptance tests for system integration. |
+| [**SIGGRAPH RAG**](https://github.com/UDAYAMANOJ/siggraph-rag) | Full-stack retrieval-augmented generation application for exploring SIGGRAPH research content. |
+| [**ADAS Program Control Tower**](https://github.com/UDAYAMANOJ/Adas-program-control-tower) | Interactive synthetic dashboard for validation readiness, delivery risk and recovery scenarios. |
+| [**Technical Product Casebook**](https://github.com/UDAYAMANOJ/technical-product-casebook) | Sanitized case studies in ADAS integration, perception validation and systems leadership. |
 
-## Contact
+*Portfolio demonstrations use synthetic data, simulation or public research content; they do not include employer code or confidential customer artifacts.*
 
-- LinkedIn: [linkedin.com/in/connectwithmanoju](https://www.linkedin.com/in/connectwithmanoju/)
-- Email: udayamanoj1@gmail.com
+## Engineering focus
 
-I am interested in technical product and systems leadership opportunities across autonomous systems, embedded platforms and Physical AI.
+| Domain | Tools and areas |
+| --- | --- |
+| **Computer vision & autonomy** | Camera calibration, perception, sensor fusion, visual SLAM and odometry |
+| **Embedded systems** | C++, Python, AUTOSAR, CAN, diagnostics, system and software interfaces |
+| **Validation & delivery** | SIL, PIL, HIL, VIL, ASPICE, requirements and traceability |
+| **AI orchestration** | LLM-powered engineering workflows, retrieval-augmented generation, AI adoption |
+
+## Experience
+
+- **Valeo · 4 Nov 2022–present** — Computer Vision Function Owner; previously Senior Engineer, Technology Management. Focused on parking perception, calibration, integration and customer delivery.
+- **Aptiv · 24 May 2021–3 Nov 2022** — ADAS Product Owner and Embedded Software Developer. Multi-supplier ADAS integration involving Mobileye, Ford, Valeo and Aptiv.
+- **GM/GMTCI–TCS assignment · 23 Jul 2018–19 May 2021** — Combined GM-related work period: AUTOSAR base software development, engine and transmission control module validation, and involvement in EV Hummer propulsion systems.
+
+## What I'm working on
+
+- Deepening hands-on camera geometry, calibration and embedded C++ skills.
+- Exploring ROS 2 and practical robotics integration through independent projects.
+- Sharing engineering lessons and AI-enabled workflows across the autonomy community.
+
+**Systems have interfaces. So do teams. Both deserve attention.**
