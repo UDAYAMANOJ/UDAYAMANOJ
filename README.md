@@ -13,6 +13,7 @@ I bring 8+ years of automotive software and ADAS experience across Valeo, Aptiv 
 
 | Project | What it demonstrates |
 | --- | --- |
+| [**Camera Calibration Inspector**](https://github.com/UDAYAMANOJ/camera-calibration-inspector) | Interactive synthetic reprojection residual analysis: visual patterns, RMS, median, and maximum error. |
 | [**Perception Validation Notebook**](https://github.com/UDAYAMANOJ/perception-validation-notebook) | Reproducible synthetic object-classification and direction-estimation evaluation, with error analysis. |
 | [**Autonomy Interface Lab**](https://github.com/UDAYAMANOJ/autonomy-interface-lab) | Simulated message contracts, component boundaries and acceptance tests for system integration. |
 | [**SIGGRAPH RAG**](https://github.com/UDAYAMANOJ/siggraph-rag) | Full-stack retrieval-augmented generation application for exploring SIGGRAPH research content. |
